@@ -7,7 +7,10 @@
 - 35个候选工具逐个审计，装好的逐个冒烟测试，6个装不上写明原因
 
 ## 怎么跑
-一条命令触发全流程，12项校验自动执行，失败定位到环节单独重跑。
+```bash
+python pipeline.py examples/my-ep.json --out out/<slug> --dry-run   # 先校验
+python pipeline.py examples/my-ep.json --out out/<slug>             # 出片
+python check.py out/<slug>/<slug>.mp4 --expect-duration 60-90       # 验收
 
 ## 我做的 vs AI做的
 - 我：定12项校验规则、工具取舍、选题与发布规格
