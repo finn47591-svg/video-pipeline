@@ -29,9 +29,7 @@
 
 ## 已知问题
 - 简笔动画精细度不如逐帧动漫
-- 540p放大文字略软
-
-在线演示：https://muse.ai/s/yan-shou-yan-shi-verifier-demo-xcx07lxhxbxlmrcxq/NAqf3DHzMVB7z0krF1dQ9Nn7UiQIsOIZrIBu6bdJI5Q
+- 540p放大文字略
 
 结果（真实运行）
 - 带病样本：17分，6项失败、3项警告，失败逐项定位到行并给改法
