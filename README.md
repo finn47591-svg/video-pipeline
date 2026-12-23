@@ -1,7 +1,7 @@
 # 视频生产管线
 
 
-一句话：一条命令出片，12项自动校验，失败定位单独重跑。
+一句话：一条命令出片，14项自动校验（13类，loudness_lufs含两条），失败定位单独重跑。
 
 
 ## 结果（真实运行）
@@ -11,14 +11,14 @@
 
 ## 怎么跑
 ```bash
-python pipeline.py examples/my-ep.json --out out/<slug> --dry-run   # 先校验
-python pipeline.py examples/my-ep.json --out out/<slug>             # 出片
+python pipeline.py examples/sample-empty-city.json --out out/<slug> --dry-run   # 先校验
+python pipeline.py examples/sample-empty-city.json --out out/<slug>             # 出片
 python check.py out/<slug>/<slug>.mp4 --expect-duration 60-90       # 验收
 ```
 
 
 ## 我做的 vs AI做的
-- 我：定12项校验规则、工具取舍、选题与发布规格
+- 我：定14项校验规则（13类，loudness_lufs含两条）、工具取舍、选题与发布规格
 - AI：渲染与编排代码（AI生成，我审核修改）
 
 
